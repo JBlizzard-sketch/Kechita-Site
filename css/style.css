@@ -1,0 +1,18 @@
+
+:root{--brand:#0b6e4f;--accent:#ff8a00;--muted:#6b7280;--container:1100px}
+*{box-sizing:border-box}body{font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;margin:0;color:#0f1724;background:#fff}
+.container{width:92%;max-width:var(--container);margin:0 auto;padding:18px}
+.site-header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:40}
+.logo img{display:block}
+.nav-list{align-items:center}
+.btn{background:var(--brand);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+.hero{padding:48px 0;display:flex;gap:32px;align-items:center;flex-wrap:wrap;background:linear-gradient(90deg,#f6fff9, #ffffff)}
+.hero .left{flex:1;min-width:280px}
+.hero h1{font-size:36px;margin:0 0 12px;color:var(--brand)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:22px}
+.card{background:#fff;padding:18px;border-radius:12px;box-shadow:0 10px 24px rgba(16,24,40,0.06)}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:12px}
+.form-row{display:flex;gap:8px;flex-wrap:wrap}
+input,textarea,select{padding:10px;border-radius:8px;border:1px solid #e9eef2;width:100%}
+footer.site-footer{background:var(--brand);color:#fff;padding:28px 0;margin-top:48px}
+@media(min-width:900px){.hero h1{font-size:48px}}

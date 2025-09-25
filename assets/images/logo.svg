@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-label="Kechita logo">
+  <rect width="300" height="80" rx="12" fill="#0b6e4f"/>
+  <text x="20" y="50" font-family="Segoe UI, Roboto, Arial" font-size="34" fill="#fff" font-weight="700">Kechita</text>
+  <text x="170" y="50" font-family="Segoe UI, Roboto, Arial" font-size="12" fill="#fff">Micro-Loans & Growth</text>
+</svg>
